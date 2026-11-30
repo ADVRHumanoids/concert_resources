@@ -10,7 +10,7 @@
     "type": "mobile_base",
     "family": "alberoboticsGenB",
     "label": "Non-structural Mobile Base Hub",
-    "addons": [],
+    "addons": ["camera", "imu", "lidar"],
     "is_structural": false,
     "disabled": true
   },
