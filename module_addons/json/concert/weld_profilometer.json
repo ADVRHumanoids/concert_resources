@@ -1,0 +1,20 @@
+{
+    "header": {
+        "ID": "3741",
+        "name": "concert/weld_profilometer.json",
+        "date": "2026-12-17",
+        "author": "EdoardoRomiti",
+        "affiliation": "IIT",
+        "email": "edoardo.romiti@iit.it",
+        "cost": 0,
+        "type": "profilometer",
+        "variant": "laser",
+        "family": "alberoboticsGenB",
+        "label": "Profilometer - Weld Torch (ACEA)",
+        "disabled": false
+    },
+    "parameters": {
+        "xyz_offset": [-0.15879, -0.00151165, 0.366002],
+        "rpy_offset": [-0.022614800242388496, 1.3690473309886397, -0.023563114177249374]
+    }
+}
